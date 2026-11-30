@@ -3,25 +3,12 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
   ],
   "entries": [
-    {
-      "name": "Team QR Mini Marathon / Season 5",
-      "date": "2026-11-29",
-      "venue": "Queens Walkway, Pachalam, Ernakulam",
-      "distances": [
-        "10 km"
-      ],
-      "description": "Team QR Kochi lists this 10 km event. The registration provider says the event listing is sold out. A virtual option is mentioned, with its date to be announced separately; individual availability is not confirmed. Bib collection is listed at Decathlon on Vallarpadam ICT Highway, Kalamassery; collection dates and hours are not stated, so confirm with Team QR before travelling.",
-      "source": "https://eventdio.com/qr/qr-mini-marathonseason-5",
-      "registrationUrl": "https://eventdio.com/qr/qr-mini-marathonseason-5",
-      "registrationStatus": "closed",
-      "checked": "2026-11-29"
-    },
     {
       "name": "Santa Run Kochi 2026",
       "date": "2026-12-06",
@@ -83,11 +70,11 @@
       "name": "AURIX 2027 Marathon",
       "date": "2027-01-10",
       "venue": "P. J. Antony Cultural Centre, Pachalam, Kochi",
-      "description": "FitNFine now lists this AURIX festival run for 10 January; its earlier listing gave 8 January. Registration is listed as active, with a 24 December deadline. Confirm the latest race details with the organizer before paying.",
+      "description": "FitNFine now lists this AURIX festival run for 10 January; its earlier listing gave 8 January. Registration is listed as active, with a 24 December deadline. Confirm the latest race details with the organizer before paying. Reporting is at 5:30 am IST; the 10 km run starts at 6:00 am and the 5 km run at 6:20 am.",
       "source": "https://aurixfest.com/events/marathon",
       "registrationUrl": "https://aurixfest.com/events/marathon",
       "registrationStatus": "open",
-      "checked": "2026-11-24",
+      "checked": "2026-11-30",
       "distances": [
         "5 km",
         "10 km"
