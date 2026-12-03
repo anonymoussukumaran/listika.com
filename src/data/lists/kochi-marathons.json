@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -98,11 +98,11 @@
     {
       "name": "Zydus Pinkathon Kochi 2027",
       "date": "2027-01-10",
-      "venue": "Kochi; exact venue to be announced",
-      "description": "Registration is open for the Kochi edition of this women’s run, with 3 km, 5 km and 10 km options. Entries close on 3 January or earlier if full; the organizer and booking page give different closing times, so register early. The venue is still unannounced. Longer-distance categories mentioned in the FAQ require organizer approval and a personal access code; confirm their schedule directly.",
-      "source": "https://pinkathon.life/kochi/",
+      "venue": "Durbar Hall, Kochi",
+      "description": "Registration is open for the Kochi edition of this women’s run, with 3 km, 5 km and 10 km options. Entries close on 3 January or earlier if full; the organizer and booking page give different closing times, so register early. The booking page lists Durbar Hall as the race venue; the bib-collection venue remains unconfirmed. Longer-distance categories mentioned in the FAQ require organizer approval and a personal access code; confirm their schedule directly.",
+      "source": "https://pinkathon.eventsignuphub.com/kochi-2027",
       "registrationStatus": "open",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "registrationUrl": "https://pinkathon.eventsignuphub.com/kochi-2027",
       "distances": [
         "3 km",
