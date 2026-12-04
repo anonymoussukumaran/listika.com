@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -33,11 +33,11 @@
         "10 km",
         "5 km"
       ],
-      "description": "Organized by Southern Naval Command, this event has a half marathon, timed 10 km run and 5 km fun run. The organizer says registration is closed; its previously linked registration form remains accessible, so check with the organizer before attempting to register.",
+      "description": "Organized by Southern Naval Command, this event has a half marathon, timed 10 km run and 5 km fun run. Registration is closed. Registered runners can collect their race kits at Ernakulam Town Hall on 11 or 12 December, from 10:00 am to 7:00 pm on both days. Bring registration confirmation and a valid government-issued photo ID; collection on someone else’s behalf also requires their ID and an authorization note.",
       "source": "https://www.kochinavymarathon.com/",
       "registrationUrl": "https://www.kochinavymarathon.com/",
       "registrationStatus": "closed",
-      "checked": "2026-11-16"
+      "checked": "2026-12-04"
     },
     {
       "name": "Carnival Marathon 2026",
