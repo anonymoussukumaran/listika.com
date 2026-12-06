@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -33,11 +33,11 @@
         "10 km",
         "5 km"
       ],
-      "description": "Organized by Southern Naval Command, this event has a half marathon, timed 10 km run and 5 km fun run. Registration is closed. Registered runners can collect their race kits at Ernakulam Town Hall on 11 or 12 December, from 10:00 am to 7:00 pm on both days. Bring registration confirmation and a valid government-issued photo ID; collection on someone else’s behalf also requires their ID and an authorization note.",
+      "description": "Organized by Southern Naval Command, this event has a half marathon, timed 10 km run and 5 km fun run. Registration is closed. Registered runners can collect their race kits at Ernakulam Town Hall on 11 or 12 December, from 10:00 am to 7:00 pm on both days. Bring registration confirmation and a valid government-issued photo ID; collection on someone else’s behalf also requires their ID and an authorization note. Route maps are now available on the organizer’s website. Its revised provisional reporting/start times (IST) are 3:30/4:30 am for 21.1 km, 4:15/5:15 am for 10 km and 6:00/6:45 am for 5 km; reconfirm these before race day.",
       "source": "https://www.kochinavymarathon.com/",
       "registrationUrl": "https://www.kochinavymarathon.com/",
       "registrationStatus": "closed",
-      "checked": "2026-12-04"
+      "checked": "2026-12-06"
     },
     {
       "name": "Carnival Marathon 2026",
