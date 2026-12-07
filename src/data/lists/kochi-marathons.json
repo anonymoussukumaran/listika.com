@@ -3,27 +3,12 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
   ],
   "entries": [
-    {
-      "name": "Santa Run Kochi 2026",
-      "date": "2026-12-06",
-      "venue": "Lulu Bolgatty International Convention Centre, Kochi",
-      "distances": [
-        "21.1 km",
-        "10 km",
-        "5 km"
-      ],
-      "description": "The Rotary Club of Cochin Knights Trust lists a half marathon, 10 km run and 5 km fun run. Registration is closed. Registered participants can collect their kits at Decathlon Vyttila on 4 or 5 December; the organizer says there is no race-day kit distribution.",
-      "source": "https://santarunkochi.com/",
-      "registrationUrl": "https://santarunkochi.com/",
-      "registrationStatus": "closed",
-      "checked": "2026-11-24"
-    },
     {
       "name": "SBI Kochi Navy Half Marathon 2026",
       "date": "2026-12-13",
@@ -60,11 +45,11 @@
         "5 km",
         "10 km"
       ],
-      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. The booking page is accepting registrations again for 5 km and 10 km and marks the event as filling up. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer before booking.",
+      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. Early-bird sales have ended; regular entries remain available at ₹575 for 5 km and ₹775 for 10 km, before any payment-method fees. The booking page marks the event as filling up. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer before booking.",
       "source": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
       "registrationUrl": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
       "registrationStatus": "open",
-      "checked": "2026-12-02"
+      "checked": "2026-12-07"
     },
     {
       "name": "20th Cochin Carnival Marathon",
