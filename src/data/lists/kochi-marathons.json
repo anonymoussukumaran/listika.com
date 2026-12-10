@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-07",
+  "checked": "2026-12-10",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -23,6 +23,21 @@
       "registrationUrl": "https://www.kochinavymarathon.com/",
       "registrationStatus": "closed",
       "checked": "2026-12-06"
+    },
+    {
+      "name": "Midnight Neon Dash 2026",
+      "date": "2026-12-19",
+      "venue": "KV Ground, Willingdon Island, Kochi",
+      "distances": [
+        "10 km",
+        "5 km",
+        "3 km"
+      ],
+      "description": "An evening event with a timed 10 km race and untimed 5 km and 3 km family runs. Registration is available through MyRaceIndia; the organizer lists a 12 December deadline. The organizer says activities begin at 6 pm, while the booking page says 6:30 pm; confirm arrival time. Category flag-offs are provisional. Minors in the fun runs must be accompanied by a guardian.",
+      "source": "https://midnightneondash.com/",
+      "registrationUrl": "https://reg.myraceindia.com/form/MND26",
+      "registrationStatus": "open",
+      "checked": "2026-12-10"
     },
     {
       "name": "Carnival Marathon 2026",
@@ -96,6 +111,20 @@
       ]
     },
     {
+      "name": "Vibrant Vypin Marathon 2027",
+      "date": "2027-01-10",
+      "venue": "Malippuram Swathanthra Maidan, Vypin, Ernakulam district",
+      "distances": [
+        "10 km",
+        "4 km"
+      ],
+      "description": "The RacePro registration listing confirms a 10 km professional run and 4 km fun run on Vypin island. Listed entry fees are ₹599 and ₹499 respectively, with both categories shown as available. Confirm reporting time, age eligibility and final race instructions before booking.",
+      "source": "https://raceproonline.com/event/vibrant-vypin-marathon-2027-toofan-run-against-drugs",
+      "registrationUrl": "https://raceproonline.com/event/vibrant-vypin-marathon-2027-toofan-run-against-drugs",
+      "registrationStatus": "open",
+      "checked": "2026-12-10"
+    },
+    {
       "name": "Climate Awareness Run India 2027 – Kochi",
       "date": "2027-01-17",
       "venue": "Decathlon Sports, Kalamassery, Kochi",
@@ -153,6 +182,21 @@
       "registrationUrl": "https://eventdio.com/mookkannoor-marathon-5/mookkannoor-marathon-5",
       "registrationStatus": "open",
       "checked": "2026-11-16"
+    },
+    {
+      "name": "Republic Day Run Puttumanoor 2027",
+      "date": "2027-01-26",
+      "venue": "Government UP School, Puttumanoor, Ernakulam district (outside Kochi)",
+      "distances": [
+        "21.097 km",
+        "10 km",
+        "5 km"
+      ],
+      "description": "The 12th edition offers a timed half marathon and 10 km race, plus an untimed 5 km fun run. The registration provider lists early-bird fees of ₹1,000, ₹800 and ₹500 respectively until 31 December. Minors in the 5 km must run with an authorized guardian; confirm category age requirements and reporting time before booking.",
+      "source": "https://reg.myraceindia.com/form/REPUBLICDAY",
+      "registrationUrl": "https://reg.myraceindia.com/form/REPUBLICDAY",
+      "registrationStatus": "open",
+      "checked": "2026-12-10"
     },
     {
       "name": "Federal Bank Kochi Marathon 2027",
