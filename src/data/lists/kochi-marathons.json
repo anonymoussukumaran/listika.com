@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -46,11 +46,11 @@
       "distances": [
         "10 km"
       ],
-      "description": "Voice of Palluruthy lists a 10 km running event on 20 December, ahead of the wider carnival festivities. Registration is open, with a listed deadline of 10 December; check current availability before paying.",
+      "description": "Voice of Palluruthy lists a 10 km running event on 20 December, ahead of the wider carnival festivities. The stated 10 December registration deadline has passed, and the booking page now says tickets are not on sale. Contact the organizer if you need to confirm whether entries will reopen.",
       "source": "https://eventdio.com/voice-of-palluruthy/carnival-marathon-2026",
       "registrationUrl": "https://eventdio.com/voice-of-palluruthy/carnival-marathon-2026",
-      "registrationStatus": "open",
-      "checked": "2026-11-18"
+      "registrationStatus": "closed",
+      "checked": "2026-12-11"
     },
     {
       "name": "DTPC Cherai Beach Marathon Season 4",
@@ -60,11 +60,11 @@
         "5 km",
         "10 km"
       ],
-      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. Early-bird sales have ended; regular entries remain available at ₹575 for 5 km and ₹775 for 10 km, before any payment-method fees. The booking page marks the event as filling up. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer before booking.",
+      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. The booking page currently says tickets are not on sale; it does not establish whether this is temporary or the event is sold out. Check with the organizer for availability. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing before booking.",
       "source": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
       "registrationUrl": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
-      "registrationStatus": "open",
-      "checked": "2026-12-07"
+      "registrationStatus": "closed",
+      "checked": "2026-12-11"
     },
     {
       "name": "20th Cochin Carnival Marathon",
@@ -197,6 +197,22 @@
       "registrationUrl": "https://reg.myraceindia.com/form/REPUBLICDAY",
       "registrationStatus": "open",
       "checked": "2026-12-10"
+    },
+    {
+      "name": "DentCare Muvattupuzha Marathon 2027",
+      "date": "2027-02-07",
+      "venue": "Start and finish: Private Bus Stand, Muvattupuzha, Ernakulam district (outside Kochi)",
+      "distances": [
+        "42.2 km",
+        "21.1 km",
+        "10 km",
+        "4 km"
+      ],
+      "description": "Muvattupuzha Town Club lists a full marathon, half marathon, 10 km run and 4 km fun run. District offers booking from ₹400; check availability and eligibility for your category. Listed start times are 3:00 am, 3:30 am, 5:30 am and 6:30 am IST respectively. The booking page gives 7 February despite its URL containing “feb6”; confirm final instructions before travel.",
+      "source": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+      "registrationUrl": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+      "registrationStatus": "open",
+      "checked": "2026-12-11"
     },
     {
       "name": "Federal Bank Kochi Marathon 2027",
