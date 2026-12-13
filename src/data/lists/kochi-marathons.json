@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -33,11 +33,11 @@
         "5 km",
         "3 km"
       ],
-      "description": "An evening event with a timed 10 km race and untimed 5 km and 3 km family runs. Registration is available through MyRaceIndia; the organizer lists a 12 December deadline. The organizer says activities begin at 6 pm, while the booking page says 6:30 pm; confirm arrival time. Category flag-offs are provisional. Minors in the fun runs must be accompanied by a guardian.",
+      "description": "An evening event with a timed 10 km race and untimed 5 km and 3 km family runs. The organizer’s stated 12 December registration deadline has passed, but the MyRaceIndia form remains available; current registration availability is unconfirmed, so check with the organizer before paying. The organizer says activities begin at 6 pm, while the booking page says 6:30 pm; confirm arrival time. Category flag-offs are provisional. Minors in the fun runs must be accompanied by a guardian.",
       "source": "https://midnightneondash.com/",
       "registrationUrl": "https://reg.myraceindia.com/form/MND26",
-      "registrationStatus": "open",
-      "checked": "2026-12-10"
+      "registrationStatus": "unknown",
+      "checked": "2026-12-13"
     },
     {
       "name": "Carnival Marathon 2026",
@@ -60,11 +60,11 @@
         "5 km",
         "10 km"
       ],
-      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. Registration is available again for 5 km at ₹575 and 10 km at ₹775, before any payment-method fees; early-bird sales have ended. The booking page warns that places are limited. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer before booking.",
+      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. The booking page now says tickets are not on sale, after briefly reopening registration. Confirm with the organizer whether entries will reopen; this does not establish that the race is sold out or cancelled. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer before booking.",
       "source": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
       "registrationUrl": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
-      "registrationStatus": "open",
-      "checked": "2026-12-12"
+      "registrationStatus": "closed",
+      "checked": "2026-12-13"
     },
     {
       "name": "20th Cochin Carnival Marathon",
