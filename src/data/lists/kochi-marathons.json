@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-14",
+  "checked": "2026-12-16",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -241,10 +241,10 @@
         "Half marathon",
         "5 km fun run"
       ],
-      "description": "The organizer’s FAQ lists 24 October 2027 and full marathon, half marathon and 5 km fun-run categories. Treat the date as provisional: the homepage and registration link still refer to the 2026 edition, and the FAQ retains some older details. The 2027 venue and registration availability are unconfirmed; check with the organizer before making plans.",
-      "source": "https://www.spicecoastmarathon.com/faq/",
+      "description": "The organizer’s homepage and FAQ now announce 24 October 2027, with full marathon, half marathon and 5 km fun-run categories. The 2027 venue is still to be announced, and registration availability is unconfirmed: the registration link still points to the 2026 edition. Some FAQ details, including bib collection, retain conflicting dates; wait for updated race instructions before making travel plans.",
+      "source": "https://www.spicecoastmarathon.com/",
       "registrationStatus": "unknown",
-      "checked": "2026-11-16"
+      "checked": "2026-12-16"
     }
   ],
   "ordering": {
