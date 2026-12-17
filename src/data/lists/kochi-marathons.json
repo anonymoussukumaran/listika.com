@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -18,11 +18,11 @@
         "5 km",
         "3 km"
       ],
-      "description": "An evening event with a timed 10 km race and untimed 5 km and 3 km family runs. The organizer’s stated 12 December registration deadline has passed, but the MyRaceIndia form remains available; current registration availability is unconfirmed, so check with the organizer before paying. The organizer says activities begin at 6 pm, while the booking page says 6:30 pm; confirm arrival time. Category flag-offs are provisional. Minors in the fun runs must be accompanied by a guardian.",
+      "description": "An evening event with a timed 10 km race and untimed 5 km and 3 km family runs. MyRaceIndia now explicitly says registration is closed. The organizer lists activities from 6 pm; confirm reporting and category start times in your runner instructions. Race-kit pickup is provisionally on 17 and 18 December on Willingdon Island, with the exact location and hours still to be confirmed. Minors in the fun runs must be accompanied by a guardian.",
       "source": "https://midnightneondash.com/",
       "registrationUrl": "https://reg.myraceindia.com/form/MND26",
-      "registrationStatus": "unknown",
-      "checked": "2026-12-13"
+      "registrationStatus": "closed",
+      "checked": "2026-12-17"
     },
     {
       "name": "Carnival Marathon 2026",
@@ -31,11 +31,11 @@
       "distances": [
         "10 km"
       ],
-      "description": "Voice of Palluruthy lists a 10 km running event on 20 December, ahead of the wider carnival festivities. The stated 10 December registration deadline has passed, and the booking page now says tickets are not on sale. Contact the organizer if you need to confirm whether entries will reopen.",
+      "description": "Voice of Palluruthy lists a 10 km running event on 20 December, ahead of the wider carnival festivities. The stated 10 December registration deadline has passed, and the booking page says tickets are not on sale. Bib collection is listed at Decathlon Vyttila, but collection dates and hours are not specified; confirm these with the organizer. Reporting is at 5:00 am and flag-off at 5:30 am.",
       "source": "https://eventdio.com/voice-of-palluruthy/carnival-marathon-2026",
       "registrationUrl": "https://eventdio.com/voice-of-palluruthy/carnival-marathon-2026",
       "registrationStatus": "closed",
-      "checked": "2026-12-11"
+      "checked": "2026-12-17"
     },
     {
       "name": "DTPC Cherai Beach Marathon Season 4",
@@ -60,11 +60,11 @@
         "10 km",
         "5 km"
       ],
-      "description": "The organizer lists a 21 km half marathon starting at 5:30 am, a 10 km fun run at 6:00 am and a 5 km fun run at 6:30 am. Its registration form is available, with a stated deadline of 25 December. Bib collection starts on 26 December at Gautham Hospital and Decathlon Vyttila; confirm collection hours and your pickup location with the organizer. This is separate from the Palluruthy race on 20 December.",
+      "description": "The organizer lists a 21 km half marathon starting at 5:30 am, a 10 km fun run at 6:00 am and a 5 km fun run at 6:30 am. Its registration form is available, with the deadline now stated as 20 December, earlier than the previously listed 25 December. Bib collection is now listed at Gautham Hospital on 21, 22 and 23 December; confirm pickup hours and bring your payment receipt. This is separate from the Palluruthy race on 20 December.",
       "source": "https://www.cochincarnivalmarathon.com/",
       "registrationUrl": "https://www.cochincarnivalmarathon.com/#home",
       "registrationStatus": "open",
-      "checked": "2026-12-01"
+      "checked": "2026-12-17"
     },
     {
       "name": "AURIX 2027 Marathon",
