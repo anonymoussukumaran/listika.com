@@ -3,25 +3,12 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
   ],
   "entries": [
-    {
-      "name": "Carnival Marathon 2026",
-      "date": "2026-12-20",
-      "venue": "Arjunan Master Open Air Ground, Palluruthy, Kochi",
-      "distances": [
-        "10 km"
-      ],
-      "description": "Voice of Palluruthy lists a 10 km running event on 20 December, ahead of the wider carnival festivities. The stated 10 December registration deadline has passed, and the booking page confirms registration is closed. Bib collection is listed at Decathlon Vyttila, but collection dates and hours are not specified; confirm these with the organizer. Reporting is at 5:00 am and flag-off at 5:30 am.",
-      "source": "https://eventdio.com/voice-of-palluruthy/carnival-marathon-2026",
-      "registrationUrl": "https://eventdio.com/voice-of-palluruthy/carnival-marathon-2026",
-      "registrationStatus": "closed",
-      "checked": "2026-12-20"
-    },
     {
       "name": "DTPC Cherai Beach Marathon Season 4",
       "date": "2026-12-27",
@@ -30,11 +17,11 @@
         "5 km",
         "10 km"
       ],
-      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. The booking page now says tickets are not on sale, after briefly reopening registration. Confirm with the organizer whether entries will reopen; this does not establish that the race is sold out or cancelled. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer before booking.",
+      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. The booking page now explicitly says the event is sold out and offers a waitlist. Bib collection is listed at Decathlon Kalamassery, on Vallarpadam ICT Highway; confirm collection dates and hours with the organizer. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer.",
       "source": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
       "registrationUrl": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
       "registrationStatus": "closed",
-      "checked": "2026-12-13"
+      "checked": "2026-12-23"
     },
     {
       "name": "20th Cochin Carnival Marathon",
@@ -45,11 +32,11 @@
         "10 km",
         "5 km"
       ],
-      "description": "The organizer lists a 21 km half marathon starting at 5:30 am, a 10 km fun run at 6:00 am and a 5 km fun run at 6:30 am. Its registration form is available, with the deadline now stated as 20 December, earlier than the previously listed 25 December. Bib collection is now listed at Gautham Hospital on 21, 22 and 23 December; confirm pickup hours and bring your payment receipt. This is separate from the Palluruthy race on 20 December.",
+      "description": "The organizer lists a 21 km half marathon starting at 5:30 am, a 10 km fun run at 6:00 am and a 5 km fun run at 6:30 am. Registration is now explicitly closed. Bib collection is listed at Gautham Hospital on 21, 22 and 23 December; confirm pickup hours with the organizer.",
       "source": "https://www.cochincarnivalmarathon.com/",
       "registrationUrl": "https://www.cochincarnivalmarathon.com/#home",
-      "registrationStatus": "open",
-      "checked": "2026-12-17"
+      "registrationStatus": "closed",
+      "checked": "2026-12-23"
     },
     {
       "name": "AURIX 2027 Marathon",
