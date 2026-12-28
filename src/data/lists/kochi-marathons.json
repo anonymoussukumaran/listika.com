@@ -3,41 +3,12 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
   ],
   "entries": [
-    {
-      "name": "DTPC Cherai Beach Marathon Season 4",
-      "date": "2026-12-27",
-      "venue": "Cherai Beach Parking Area, Cherai, Ernakulam district",
-      "distances": [
-        "5 km",
-        "10 km"
-      ],
-      "description": "Cherai Runners Club lists this event in association with Ernakulam DTPC. The booking page now explicitly says the event is sold out. Bib collection is listed at Decathlon Kalamassery, on Vallarpadam ICT Highway; confirm collection dates and hours with the organizer. The event page mentions a non-timed bib, while the provider index mentions a timing chip; confirm timing with the organizer.",
-      "source": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
-      "registrationUrl": "https://eventdio.com/cherai-runners-club/dtpc-cherai-beach-marathon-season-4",
-      "registrationStatus": "closed",
-      "checked": "2026-12-27"
-    },
-    {
-      "name": "20th Cochin Carnival Marathon",
-      "date": "2026-12-27",
-      "venue": "Start and finish: Vasco da Gama Square, Fort Kochi",
-      "distances": [
-        "21 km",
-        "10 km",
-        "5 km"
-      ],
-      "description": "The organizer lists a 21 km half marathon starting at 5:30 am, a 10 km fun run at 6:00 am and a 5 km fun run at 6:30 am. Registration is now explicitly closed. Bib collection is listed at Gautham Hospital on 21, 22 and 23 December; confirm pickup hours with the organizer.",
-      "source": "https://www.cochincarnivalmarathon.com/",
-      "registrationUrl": "https://www.cochincarnivalmarathon.com/#home",
-      "registrationStatus": "closed",
-      "checked": "2026-12-23"
-    },
     {
       "name": "AURIX 2027 Marathon",
       "date": "2027-01-10",
