@@ -3,7 +3,7 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
@@ -46,11 +46,11 @@
         "10 km",
         "4 km"
       ],
-      "description": "The RacePro registration listing confirms a 10 km professional run and 4 km fun run on Vypin island. Listed entry fees are ₹599 and ₹499 respectively, with both categories shown as available. Confirm reporting time, age eligibility and final race instructions before booking.",
-      "source": "https://raceproonline.com/event/vibrant-vypin-marathon-2027-toofan-run-against-drugs",
+      "description": "KTGA Vypin lists a 10 km run and 4 km fun run on Vypin island. Registration availability is unconfirmed: the organizer’s schedule gives a 25 December 2026 deadline (another section has an inconsistent year), while RacePro still lists both categories as available at ₹599 and ₹499. Confirm acceptance with the organizer before paying. Reporting starts at 5:15 am IST; the 10 km and 4 km flag-offs are listed for 6:00 am and 6:15 am.",
+      "source": "https://www.ktgavypin.in/marathon",
       "registrationUrl": "https://raceproonline.com/event/vibrant-vypin-marathon-2027-toofan-run-against-drugs",
-      "registrationStatus": "open",
-      "checked": "2026-12-10"
+      "registrationStatus": "unknown",
+      "checked": "2026-12-30"
     },
     {
       "name": "Climate Awareness Run India 2027 – Kochi",
@@ -174,6 +174,19 @@
       "registrationUrl": "https://www.tesports.in/event-details/nammude-run-kochi-2027.php",
       "registrationStatus": "open",
       "checked": "2026-11-16"
+    },
+    {
+      "name": "Glade Runner Kochi 2027",
+      "date": "2027-03-21",
+      "venue": "Puthuvype Beach, Vypin, Ernakulam district",
+      "distances": [
+        "2 km"
+      ],
+      "description": "The Glade Hub lists a 2 km beach obstacle race with 12 obstacles, for ages 16 and above. BookMyShow offers timed competitive entry at ₹1,999 and non-competitive entry at ₹1,249; the ₹500 festival-only ticket does not include the race. Competitive waves start from 6:00 am IST. The page lists morning and evening non-competitive sessions; confirm your assigned wave and reporting instructions before booking.",
+      "source": "https://in.bookmyshow.com/sports/glade-runner-kochi-2027/etg28t6554",
+      "registrationUrl": "https://in.bookmyshow.com/sports/glade-runner-kochi-2027/etg28t6554",
+      "registrationStatus": "open",
+      "checked": "2026-12-30"
     },
     {
       "name": "Kochi Spice Coast Marathon 2027",
