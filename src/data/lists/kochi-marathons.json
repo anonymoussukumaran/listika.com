@@ -3,12 +3,25 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
   ],
   "entries": [
+    {
+      "name": "11:59 Run Kochi Marine Drive",
+      "date": "2026-12-31",
+      "venue": "Marine Drive Ground near Classic Cruise, Kochi",
+      "distances": [
+        "Distance unconfirmed"
+      ],
+      "description": "A non-competitive New Year’s Eve community run or walk for adults aged 18 and above. District lists a meeting time of 11:45 pm IST on 31 December and an end time of 12:45 am on 1 January, with tickets from ₹499. The listed route follows the walkway towards Rainbow Bridge and back; no distance is specified. Confirm final start instructions and route details with the organizer before booking.",
+      "source": "https://www.district.in/events/1159-run-kochi-marine-drive-dec31-2026-buy-tickets",
+      "registrationUrl": "https://www.district.in/events/1159-run-kochi-marine-drive-dec31-2026-buy-tickets",
+      "registrationStatus": "open",
+      "checked": "2026-12-31"
+    },
     {
       "name": "AURIX 2027 Marathon",
       "date": "2027-01-10",
