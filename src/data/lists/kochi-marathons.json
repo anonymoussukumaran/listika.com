@@ -3,34 +3,21 @@
   "title": "Upcoming marathons and running events in Kochi",
   "description": "Compare upcoming full and half marathons, 10K races and shorter runs around Kochi, with registration links.",
   "intro": "A source-checked calendar of announced running events in Kochi and the surrounding Ernakulam area. It includes full and half marathons as well as shorter races and family runs; a shorter run is not necessarily a marathon. Dates, venues and registration can change, so confirm with the organizer before making plans.",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "timezone": "Asia/Kolkata",
   "collections": [
     "kochi"
   ],
   "entries": [
     {
-      "name": "11:59 Run Kochi Marine Drive",
-      "date": "2026-12-31",
-      "venue": "Marine Drive Ground near Classic Cruise, Kochi",
-      "distances": [
-        "Distance unconfirmed"
-      ],
-      "description": "A non-competitive New Year’s Eve community run or walk for adults aged 18 and above. District lists a meeting time of 11:45 pm IST on 31 December and an end time of 12:45 am on 1 January, with tickets from ₹499. The listed route follows the walkway towards Rainbow Bridge and back; no distance is specified. Confirm final start instructions and route details with the organizer before booking.",
-      "source": "https://www.district.in/events/1159-run-kochi-marine-drive-dec31-2026-buy-tickets",
-      "registrationUrl": "https://www.district.in/events/1159-run-kochi-marine-drive-dec31-2026-buy-tickets",
-      "registrationStatus": "open",
-      "checked": "2026-12-31"
-    },
-    {
       "name": "AURIX 2027 Marathon",
       "date": "2027-01-10",
       "venue": "P. J. Antony Cultural Centre, Pachalam, Kochi",
-      "description": "FitNFine now lists this AURIX festival run for 10 January; its earlier listing gave 8 January. Registration is listed as active, with the deadline extended to 31 December 2026 at 11:59 pm IST. Confirm the latest race details with the organizer before paying. Reporting is at 5:30 am IST; the 10 km run starts at 6:00 am and the 5 km run at 6:20 am.",
+      "description": "FitNFine now lists this AURIX festival run for 10 January; its earlier listing gave 8 January. Registration availability is unconfirmed: the page still says registration is active, but its stated deadline of 31 December 2026 at 11:59 pm IST has passed. Confirm the latest race details with the organizer before paying. Reporting is at 5:30 am IST; the 10 km run starts at 6:00 am and the 5 km run at 6:20 am.",
       "source": "https://aurixfest.com/events/marathon",
       "registrationUrl": "https://aurixfest.com/events/marathon",
-      "registrationStatus": "open",
-      "checked": "2026-12-25",
+      "registrationStatus": "unknown",
+      "checked": "2027-01-01",
       "distances": [
         "5 km",
         "10 km"
@@ -133,11 +120,11 @@
         "10 km",
         "5 km"
       ],
-      "description": "The 12th edition offers a timed half marathon and 10 km race, plus an untimed 5 km fun run. The registration provider lists early-bird fees of ₹1,000, ₹800 and ₹500 respectively until 31 December. Minors in the 5 km must run with an authorized guardian; confirm category age requirements and reporting time before booking.",
+      "description": "The 12th edition offers a timed half marathon and 10 km race, plus an untimed 5 km fun run. The registration page still displays ₹1,000, ₹800 and ₹500 respectively, but its advertised early-bird period ended on 31 December; confirm the current fee before paying. Minors in the 5 km must run with an authorized guardian; confirm category age requirements and reporting time before booking.",
       "source": "https://reg.myraceindia.com/form/REPUBLICDAY",
       "registrationUrl": "https://reg.myraceindia.com/form/REPUBLICDAY",
       "registrationStatus": "open",
-      "checked": "2026-12-10"
+      "checked": "2027-01-01"
     },
     {
       "name": "DentCare Muvattupuzha Marathon 2027",
